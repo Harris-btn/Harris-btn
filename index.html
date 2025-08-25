@@ -3,255 +3,121 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pour Toi, Mon Amour</title>
-    <style>
-        body {
-            background-color: #f9f3f3;
-            font-family: 'Georgia', serif;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            min-height: 100vh;
-            overflow-x: hidden;
-        }
-        .container {
-            max-width: 800px;
-            padding: 40px;
-            text-align: center;
-            position: relative;
-        }
-        h1 {
-            color: #d63384;
-            font-size: 2.5rem;
-            margin-bottom: 30px;
-            opacity: 0;
-            animation: fadeIn 2s forwards;
-        }
-        .letter {
-            background-color: white;
-            padding: 30px;
-            border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            text-align: left;
-            line-height: 1.8;
-            font-size: 1.1rem;
-            position: relative;
-            margin-bottom: 30px;
-        }
-        .paragraph {
-            opacity: 0;
-            transform: translateY(20px);
-            margin-bottom: 20px;
-        }
-        .heart {
-            position: absolute;
-            font-size: 24px;
-            color: #d63384;
-            animation: floating 3s infinite alternate;
-            opacity: 0;
-        }
-        .photo-frame {
-            width: 200px;
-            height: 200px;
-            margin: 30px auto;
-            border: 10px solid #fff;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            opacity: 0;
-            transform: rotate(-5deg);
-            overflow: hidden;
-        }
-        .signature {
-            font-family: 'Brush Script MT', cursive;
-            font-size: 1.8rem;
-            color: #d63384;
-            margin-top: 30px;
-            opacity: 0;
-            text-align: right;
-        }
-        .floating-elements {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: -1;
-        }
-        .music-control {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            background-color: #d63384;
-            color: white;
-            border: none;
-            padding: 10px 15px;
-            border-radius: 50px;
-            cursor: pointer;
-            opacity: 0.7;
-            transition: opacity 0.3s;
-        }
-        .music-control:hover {
-            opacity: 1;
-        }
-        
-        @keyframes fadeIn {
-            to { opacity: 1; }
-        }
-        @keyframes fadeInSlide {
-            to { 
-                opacity: 1; 
-                transform: translateY(0);
-            }
-        }
-        @keyframes floating {
-            from { transform: translateY(0) rotate(0); }
-            to { transform: translateY(-20px) rotate(10deg); }
-        }
-        @keyframes floatIn {
-            0% { opacity: 0; transform: scale(0.5) rotate(-10deg); }
-            100% { opacity: 1; transform: scale(1) rotate(-5deg); }
-        }
-
-        @media (max-width: 600px) {
-            .container {
-                padding: 20px;
-            }
-            h1 {
-                font-size: 2rem;
-            }
-            .letter {
-                padding: 20px;
-                font-size: 1rem;
-            }
-        }
-    </style>
+    <meta name="description" content="Agence de trading professionnelle: exécution rapide, gestion du risque, stratégies quantitatives et accompagnement personnalisé.">
+    <meta name="theme-color" content="#0b1020">
+    <title>NovaTrade — Agence de trading professionnelle</title>
+    <link rel="preload" href="styles/main.css" as="style">
+    <link rel="stylesheet" href="styles/main.css">
+    <meta property="og:title" content="NovaTrade — Agence de trading professionnelle">
+    <meta property="og:description" content="Nous transformons la volatilité en opportunités avec des stratégies robustes et un contrôle du risque.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="./">
 </head>
 <body>
-    <div class="floating-elements" id="floatingElements"></div>
-    
-    <div class="container">
-        <h1>Pour Toi, Mon Amour</h1>
-        
-        <div class="letter">
-            <p class="paragraph" data-delay="1000">Ma chérie,</p>
-            
-            <p class="paragraph" data-delay="3000">Je voulais trouver un moyen spécial de t'exprimer tout ce que je ressens pour toi. Les mots semblent parfois insuffisants pour décrire la profondeur de mes sentiments, mais j'espère que cette petite création numérique te montrera à quel point tu es importante pour moi.</p>
-            
-            <p class="paragraph" data-delay="7000">Je me souviens encore de notre première rencontre. Tu m'as recalé si magistralement que j'aurais dû être découragé. Qui aurait cru que ce début difficile se transformerait en ce que nous partageons aujourd'hui? Parfois, les meilleures histoires commencent par les débuts les plus improbables..</p>
-            
-            <div class="photo-frame" data-delay="11000">
-                <img src="IMG-20250313-WA0351.jpg" alt="Notre photo ensemble" style="width: 100%; height: 100%; object-fit: cover;">
-            </div>
-            
-            <p class="paragraph" data-delay="13000">Chaque jour passé à tes côtés est un cadeau. J'aime ta façon de rire, ta gentillesse, ton intelligence et ta passion. Tu m'inspires à devenir une meilleure personne.</p>
-            
-            <p class="paragraph" data-delay="17000">Je chéris nos moments ensemble - nos longues conversations, nos silences confortables, nos aventures spontanées, et même nos petits désaccords qui nous rapprochent toujours davantage.</p>
-            
-            <p class="paragraph" data-delay="21000">Je voulais créer quelque chose d'aussi unique que toi, quelque chose qui puisse te faire sourire quand tu y penses. J'espère avoir réussi.</p>
-            
-            <p class="paragraph" data-delay="25000">Tu comptes beaucoup pour moi et je suis content de t'avoir dans ma vie.J'apprécie vraiment ta présence et tout ce que tu m'apportes.Je tiens à toi et j'aime passer du temps ensemble.</p>
-            
-            <p class="signature" data-delay="29000">Avec tout mon amour,<br>Cédrick</p>
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="index.html" aria-label="NovaTrade Accueil">
+                <span class="brand-badge" aria-hidden="true"></span>
+                NovaTrade
+            </a>
+            <nav class="nav-links" data-menu>
+                <a href="services.html">Services</a>
+                <a href="about.html">À propos</a>
+                <a href="pricing.html">Tarifs</a>
+                <a href="contact.html" class="btn btn-primary">Nous contacter</a>
+            </nav>
+            <button class="btn" data-menu-toggle aria-label="Ouvrir le menu">Menu</button>
         </div>
-        
-        <button class="music-control" id="musicToggle">♫ Musique</button>
-    </div>
-    
-    <audio id="backgroundMusic" loop>
-        <!--l'URL de  musique  -->
-        <source src="Amir_-_Complémentaires__Clip_officiel_(48k).mp3" type="audio/mpeg">
-    </audio>
-    
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Animation des paragraphes
-            const paragraphs = document.querySelectorAll('.paragraph, .photo-frame, .signature');
-            
-            paragraphs.forEach(para => {
-                const delay = parseInt(para.getAttribute('data-delay')) || 1000;
-                
-                setTimeout(() => {
-                    para.style.animation = 'fadeInSlide 1.5s forwards';
-                    
-                    // Ajouter des cœurs flottants après certains paragraphes
-                    if (Math.random() > 0.5) {
-                        setTimeout(() => createFloatingHeart(para), 1000);
-                    }
-                }, delay);
-            });
-            
-            // Animation de la photo
-            const photoFrame = document.querySelector('.photo-frame');
-            if (photoFrame) {
-                const delay = parseInt(photoFrame.getAttribute('data-delay')) || 1000;
-                setTimeout(() => {
-                    photoFrame.style.animation = 'floatIn 1.5s forwards';
-                }, delay);
-            }
-            
-            // Créer des éléments flottants en arrière-plan
-            createFloatingElements();
-            
-            // Contrôle de la musique
-            const musicToggle = document.getElementById('musicToggle');
-            const music = document.getElementById('backgroundMusic');
-            
-            musicToggle.addEventListener('click', function() {
-                if (music.paused) {
-                    music.play();
-                    musicToggle.textContent = '♫ Pause';
-                } else {
-                    music.pause();
-                    musicToggle.textContent = '♫ Musique';
-                }
-            });
-            
-            // Animation apparition du bouton musique
-            setTimeout(() => {
-                musicToggle.style.animation = 'fadeIn 1s forwards';
-            }, 2000);
-        });
-        
-        function createFloatingHeart(element) {
-            const heart = document.createElement('div');
-            heart.className = 'heart';
-            heart.innerHTML = '❤️';
-            heart.style.left = `${Math.random() * 80 + 10}%`;
-            heart.style.top = `${element.offsetTop + Math.random() * element.offsetHeight}px`;
-            heart.style.animation = `floating ${Math.random() * 2 + 2}s infinite alternate`;
-            heart.style.animationDelay = `${Math.random()}s`;
-            
-            setTimeout(() => {
-                heart.style.opacity = '1';
-            }, 100);
-            
-            document.querySelector('.letter').appendChild(heart);
-        }
-        
-        function createFloatingElements() {
-            const container = document.getElementById('floatingElements');
-            const elements = ['✨', '💖', '✨', '💕', '✨'];
-            
-            for (let i = 0; i < 30; i++) {
-                const element = document.createElement('div');
-                element.textContent = elements[Math.floor(Math.random() * elements.length)];
-                element.style.position = 'absolute';
-                element.style.left = `${Math.random() * 100}%`;
-                element.style.top = `${Math.random() * 100}%`;
-                element.style.opacity = '0';
-                element.style.fontSize = `${Math.random() * 20 + 10}px`;
-                element.style.animation = `floating ${Math.random() * 6 + 4}s infinite alternate`;
-                element.style.animationDelay = `${Math.random() * 5}s`;
-                
-                setTimeout(() => {
-                    element.style.opacity = '0.5';
-                }, Math.random() * 5000);
-                
-                container.appendChild(element);
-            }
-        }
-    </script>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <span class="eyebrow">Agence de trading</span>
+                    <h1>Nous transformons la volatilité en opportunités</h1>
+                    <p class="sub">Exécution ultra-rapide, data de marché en temps réel, algorithmes éprouvés et gestion du risque stricte. Un accompagnement complet pour traders actifs et gestionnaires de portefeuille.</p>
+                    <div style="display:flex; gap:10px; flex-wrap:wrap; margin:14px 0 0;">
+                        <a class="btn btn-primary" href="contact.html">Demander une consultation</a>
+                        <a class="btn" href="services.html">Découvrir nos services</a>
+                    </div>
+                    <div class="stat-row">
+                        <div class="stat"><div class="num">5 ms</div><div class="lbl">Exécution moyenne</div></div>
+                        <div class="stat"><div class="num">99,98%</div><div class="lbl">Disponibilité plateforme</div></div>
+                        <div class="stat"><div class="num">24/7</div><div class="lbl">Monitoring des risques</div></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="media progressive">
+                        <img src="assets/images/placeholder.svg" data-src="assets/images/team.jpg" alt="Équipe NovaTrade au bureau de trading" width="960" height="640" loading="lazy" decoding="async" fetchpriority="high">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Nos piliers</h2>
+                <p class="lead">Robustesse, performance et transparence. Nous construisons des systèmes qui tiennent dans la durée.</p>
+                <div class="card-grid">
+                    <article class="card">
+                        <h3>Stratégies quantitatives</h3>
+                        <p>Recherche systématique, backtests rigoureux et exécution automatisée pour limiter l'émotionnel.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Gestion du risque</h3>
+                        <p>Contrôle des expositions, limites dynamiques, stress tests et plans de contingence.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Infrastructure faible latence</h3>
+                        <p>Colocation, flux bas niveau, ordonnancement optimisé et surveillance en temps réel.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Ce que nous offrons</h2>
+                <p class="lead">Forex, indices, actions et crypto. De l'idéation à l'exécution, avec un support premium.</p>
+                <div style="display:flex; gap:12px; flex-wrap:wrap;">
+                    <a class="btn" href="services.html#execution">Exécution & routage</a>
+                    <a class="btn" href="services.html#quant">Recherche quantitative</a>
+                    <a class="btn" href="services.html#risk">Gestion du risque</a>
+                    <a class="btn" href="services.html#formation">Formation</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="card" style="display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap;">
+                    <div>
+                        <h3>Prêt à passer au niveau supérieur ?</h3>
+                        <p class="lead">Parlez-nous de vos objectifs. Nous concevrons un plan d'action concret et mesurable.</p>
+                    </div>
+                    <a class="btn btn-primary" href="contact.html">Parler à un expert</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>© <span id="y"></span> NovaTrade</div>
+            <nav style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="about.html">À propos</a>
+                <a href="services.html">Services</a>
+                <a href="pricing.html">Tarifs</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+        <div class="container" style="padding-bottom:18px; color:#a9b5d1; opacity:0.85; font-size:12px;">
+            Le trading comporte des risques de perte totale ou partielle du capital. Les performances passées ne préjugent pas des performances futures.
+        </div>
+    </footer>
+
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+    <script src="scripts/main.js" defer></script>
 </body>
 </html>

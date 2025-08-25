@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — NovaTrade</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="index.html" aria-label="NovaTrade Accueil">
+                <span class="brand-badge" aria-hidden="true"></span>
+                NovaTrade
+            </a>
+            <nav class="nav-links" data-menu>
+                <a href="services.html">Services</a>
+                <a href="about.html">À propos</a>
+                <a href="pricing.html">Tarifs</a>
+                <a href="contact.html" class="btn btn-primary">Nous contacter</a>
+            </nav>
+            <button class="btn" data-menu-toggle aria-label="Ouvrir le menu">Menu</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <h1>Contactez-nous</h1>
+                <p class="lead">Parlez-nous de votre projet. Nous revenons vers vous sous 24h.</p>
+                <div class="card" style="max-width:720px;">
+                    <form action="#" method="post" onsubmit="event.preventDefault(); alert('Merci ! Nous vous répondrons très vite.');">
+                        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+                            <label>Nom<br><input name="name" required style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border); background:#0f172a; color:var(--text);"></label>
+                            <label>Email<br><input name="email" type="email" required style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border); background:#0f172a; color:var(--text);"></label>
+                        </div>
+                        <label style="display:block; margin-top:12px;">Message<br>
+                            <textarea name="message" rows="6" required style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border); background:#0f172a; color:var(--text);"></textarea>
+                        </label>
+                        <div style="margin-top:12px; display:flex; gap:10px; align-items:center;">
+                            <button class="btn btn-primary" type="submit">Envoyer</button>
+                            <span style="color:var(--muted); font-size:12px;">Nous ne partageons jamais vos données.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>© <span id="y"></span> NovaTrade</div>
+            <nav style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="about.html">À propos</a>
+                <a href="services.html">Services</a>
+                <a href="pricing.html">Tarifs</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+    <script src="scripts/main.js" defer></script>
+</body>
+</html>
