@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services — NovaTrade</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="index.html" aria-label="NovaTrade Accueil">
+                <span class="brand-badge" aria-hidden="true"></span>
+                NovaTrade
+            </a>
+            <nav class="nav-links" data-menu>
+                <a href="services.html">Services</a>
+                <a href="about.html">À propos</a>
+                <a href="pricing.html">Tarifs</a>
+                <a href="contact.html" class="btn btn-primary">Nous contacter</a>
+            </nav>
+            <button class="btn" data-menu-toggle aria-label="Ouvrir le menu">Menu</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="section" id="execution">
+            <div class="container">
+                <h1>Nos services</h1>
+                <p class="lead">De l'exécution à la gestion du risque, nous couvrons l'ensemble de la chaîne de valeur du trading moderne.</p>
+                <div class="card-grid" style="margin-top:18px;">
+                    <article class="card">
+                        <h3>Exécution & routage</h3>
+                        <p>Accès multi-venues, smart order routing, réduction du slippage et contrôle des coûts.</p>
+                    </article>
+                    <article class="card" id="quant">
+                        <h3>Recherche quantitative</h3>
+                        <p>Signal research, factor models, optimisation de portefeuille et surveillance en production.</p>
+                    </article>
+                    <article class="card" id="risk">
+                        <h3>Gestion du risque</h3>
+                        <p>VaR, stress tests, limites de positions et plans de contingence automatisés.</p>
+                    </article>
+                    <article class="card" id="formation">
+                        <h3>Formation</h3>
+                        <p>Programmes sur mesure: microstructure, risk, psychologie du trader et automatisation.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>© <span id="y"></span> NovaTrade</div>
+            <nav style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="about.html">À propos</a>
+                <a href="services.html">Services</a>
+                <a href="pricing.html">Tarifs</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+    <script src="scripts/main.js" defer></script>
+</body>
+</html>
